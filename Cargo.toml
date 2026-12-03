@@ -1,0 +1,17 @@
+[package]
+name = "lwrap"
+version = "0.1.0"
+edition = "2021"
+authors = ["Hannah Sutton"]
+license = "MIT"
+description = "Fixed-width text wrapper that preserves words and reports line statistics."
+
+[lib]
+name = "lwrap"
+path = "src/lib.rs"
+
+[[bin]]
+name = "lwrap"
+path = "src/main.rs"
+
+[dependencies]
